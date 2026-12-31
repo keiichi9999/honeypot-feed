@@ -1,11 +1,11 @@
-# Honeypot Threat Feed — 2026-12-28
+# Honeypot Threat Feed — 2026-12-31
 
 TLP:CLEAR — 自由に利用・再配布できます（TLP:CLEARの場合）。
 
-- 生成日: 2026-12-28T02:49:33.000Z
+- 生成日: 2026-12-31T10:36:40.000Z
 - 提供元: hpadmin honeypot
 - 収集元: インターネットに公開したハニーポット（受動観測）
-- 収録: 攻撃元IP 100 件 / 検体ハッシュ 384 件（うちAkira関連 IP 0・hash 0）
+- 収録: 攻撃元IP 100 件 / 検体ハッシュ 430 件（うちAkira関連 IP 0・hash 0）
 
 ## ファイル
 - `blocklist-ips.txt` … 攻撃元IP一覧（ファイアウォール投入用）

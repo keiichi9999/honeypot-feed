@@ -1,7 +1,7 @@
 {
  "Event": {
-  "info": "Honeypot IOC feed 2026-12-28",
-  "date": "2026-12-28",
+  "info": "Honeypot IOC feed 2026-12-31",
+  "date": "2026-12-31",
   "threat_level_id": "2",
   "analysis": "2",
   "distribution": "3",
@@ -21,6 +21,13 @@
     "type": "ip-src",
     "category": "Network activity",
     "value": "102.135.110.39",
+    "to_ids": true,
+    "comment": "honeypot; confidence=100"
+   },
+   {
+    "type": "ip-src",
+    "category": "Network activity",
+    "value": "103.47.145.226",
     "to_ids": true,
     "comment": "honeypot; confidence=100"
    },
@@ -146,6 +153,20 @@
    {
     "type": "ip-src",
     "category": "Network activity",
+    "value": "80.94.92.69",
+    "to_ids": true,
+    "comment": "honeypot; confidence=100"
+   },
+   {
+    "type": "ip-src",
+    "category": "Network activity",
+    "value": "79.124.40.86",
+    "to_ids": true,
+    "comment": "honeypot; confidence=100"
+   },
+   {
+    "type": "ip-src",
+    "category": "Network activity",
     "value": "112.119.242.61",
     "to_ids": true,
     "comment": "honeypot; confidence=100"
@@ -209,7 +230,7 @@
    {
     "type": "ip-src",
     "category": "Network activity",
-    "value": "2.57.122.209",
+    "value": "92.118.39.71",
     "to_ids": true,
     "comment": "honeypot; confidence=100"
    },
@@ -223,7 +244,7 @@
    {
     "type": "ip-src",
     "category": "Network activity",
-    "value": "92.118.39.71",
+    "value": "2.57.122.209",
     "to_ids": true,
     "comment": "honeypot; confidence=100"
    },
@@ -244,20 +265,6 @@
    {
     "type": "ip-src",
     "category": "Network activity",
-    "value": "92.118.39.77",
-    "to_ids": true,
-    "comment": "honeypot; confidence=100"
-   },
-   {
-    "type": "ip-src",
-    "category": "Network activity",
-    "value": "2.57.122.150",
-    "to_ids": true,
-    "comment": "honeypot; confidence=100"
-   },
-   {
-    "type": "ip-src",
-    "category": "Network activity",
     "value": "195.178.110.227",
     "to_ids": true,
     "comment": "honeypot; confidence=100"
@@ -265,7 +272,21 @@
    {
     "type": "ip-src",
     "category": "Network activity",
+    "value": "92.118.39.77",
+    "to_ids": true,
+    "comment": "honeypot; confidence=100"
+   },
+   {
+    "type": "ip-src",
+    "category": "Network activity",
     "value": "195.178.110.217",
+    "to_ids": true,
+    "comment": "honeypot; confidence=100"
+   },
+   {
+    "type": "ip-src",
+    "category": "Network activity",
+    "value": "2.57.122.150",
     "to_ids": true,
     "comment": "honeypot; confidence=100"
    },
@@ -447,13 +468,6 @@
    {
     "type": "ip-src",
     "category": "Network activity",
-    "value": "153.117.53.208",
-    "to_ids": true,
-    "comment": "honeypot; confidence=97"
-   },
-   {
-    "type": "ip-src",
-    "category": "Network activity",
     "value": "103.191.118.187",
     "to_ids": true,
     "comment": "honeypot; confidence=97"
@@ -511,13 +525,6 @@
     "type": "ip-src",
     "category": "Network activity",
     "value": "202.166.165.60",
-    "to_ids": true,
-    "comment": "honeypot; confidence=96"
-   },
-   {
-    "type": "ip-src",
-    "category": "Network activity",
-    "value": "80.94.92.69",
     "to_ids": true,
     "comment": "honeypot; confidence=96"
    },
@@ -622,6 +629,13 @@
    {
     "type": "ip-src",
     "category": "Network activity",
+    "value": "2.57.122.65",
+    "to_ids": true,
+    "comment": "honeypot; confidence=94"
+   },
+   {
+    "type": "ip-src",
+    "category": "Network activity",
     "value": "108.172.167.215",
     "to_ids": true,
     "comment": "honeypot; confidence=94"
@@ -637,13 +651,6 @@
     "type": "ip-src",
     "category": "Network activity",
     "value": "121.158.230.8",
-    "to_ids": true,
-    "comment": "honeypot; confidence=93"
-   },
-   {
-    "type": "ip-src",
-    "category": "Network activity",
-    "value": "2.57.122.65",
     "to_ids": true,
     "comment": "honeypot; confidence=93"
    },
@@ -679,13 +686,6 @@
     "type": "ip-src",
     "category": "Network activity",
     "value": "37.46.232.216",
-    "to_ids": true,
-    "comment": "honeypot; confidence=93"
-   },
-   {
-    "type": "ip-src",
-    "category": "Network activity",
-    "value": "58.96.219.108",
     "to_ids": true,
     "comment": "honeypot; confidence=93"
    },
@@ -881,6 +881,13 @@
    {
     "type": "sha256",
     "category": "Payload delivery",
+    "value": "0d65771e51f11b3c5fdea1fd90afa42647bd0b70bef36f1e03068f35b60555f1",
+    "to_ids": true,
+    "comment": "captured malware: 家族不明（汎用名）"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
     "value": "0dc95fb4077cce0bff19aa1a77109d059dff6503bbf6c1b0dd2f41fc0a4c88e7",
     "to_ids": true,
     "comment": "captured malware: Prometei"
@@ -926,6 +933,13 @@
     "value": "12e975c622b455d3daeec7869922a5417a1227333e6d925017d4b8e3cced8a9b",
     "to_ids": true,
     "comment": "captured malware: CoinMiner（採掘）"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "132981ea4bc181019a63faa0eec58d99f1387d6d847595885d1c38f51b46b918",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
    },
    {
     "type": "sha256",
@@ -1049,6 +1063,20 @@
    {
     "type": "sha256",
     "category": "Payload delivery",
+    "value": "1f47e390dfedef9b8da33fba320dbc4045780fd9794e7d4e425900d58e486f25",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "2021283b65563fd5559559be726efe86cf5d5232783c3a61b66e1b92ec4d4fed",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
     "value": "205f78026bbd58235fd0131078ba1962ab8ac80315e26312644acb57e77f4ef4",
     "to_ids": true,
     "comment": "captured malware: 家族不明（汎用名）"
@@ -1059,6 +1087,13 @@
     "value": "2111d820318495a98a9f07e43ab661ef1781e2cfbdf3966e18c7b0dd25200d46",
     "to_ids": true,
     "comment": "captured malware: 未確認"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "21b5b1d870d9406cceb9662a8a1f1d482a80efc82435407ef5fe0715a09ac2f9",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
    },
    {
     "type": "sha256",
@@ -1094,6 +1129,13 @@
     "value": "256fff3dae1bb819c8b21fdc807795c3301354797ed8714b363e532c8602a94e",
     "to_ids": true,
     "comment": "captured malware: 家族不明（汎用名）"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "259b0a8591f9dbcc8e0b051249f74fbdf2a007c7530a0345918385757f6d183b",
+    "to_ids": true,
+    "comment": "captured malware: 未確認"
    },
    {
     "type": "sha256",
@@ -1238,6 +1280,13 @@
    {
     "type": "sha256",
     "category": "Payload delivery",
+    "value": "30ff6bc383584b44bc533a13920fe5903ea062207ac47bb95438ea31ab193742",
+    "to_ids": true,
+    "comment": "captured malware: Mirai"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
     "value": "3102a25b1ff3c13468769f7fe38ebaf50cf6660e7a533e2bde723bc17b8f6e39",
     "to_ids": true,
     "comment": "captured malware: CoinMiner（採掘）"
@@ -1248,6 +1297,13 @@
     "value": "31384110975802292bbfa8301113a4bb857cc1acb8b820e5459eab283646d79a",
     "to_ids": true,
     "comment": "captured malware: multiverze"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "317349359cea257b6dffd9a2d037e61ead0420aa4ea56b4e8e122034270701a8",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
    },
    {
     "type": "sha256",
@@ -1269,6 +1325,13 @@
     "value": "32c4239357071f4f7f4cd0be05b43728312de54b35a86508e6b39218bc9f1ea9",
     "to_ids": true,
     "comment": "captured malware: Mirai"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "3569e05258352b26416c5eebb6e69dff36223dc290ffd27a917ab1686e2a257d",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
    },
    {
     "type": "sha256",
@@ -1385,9 +1448,30 @@
    {
     "type": "sha256",
     "category": "Payload delivery",
+    "value": "3b483ae3796cfdda667a85ffdc36b8ca382f83f311722da9b1d56c424426a4fb",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
     "value": "3b71fa7bd09b62b79aa4becbcfe4de7dac3cf3b29bdc04351a0b2400024d5bd7",
     "to_ids": true,
     "comment": "captured malware: Mirai"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "3b86c0dcedb2370377ba9fff95328d6ec6d7cff18843f53dc183776107fa0cc2",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "3c55ddaf9c2efc1ceae1e9ebedf5ffff78e7fea115af2151e97be39e024072ad",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
    },
    {
     "type": "sha256",
@@ -1476,6 +1560,13 @@
    {
     "type": "sha256",
     "category": "Payload delivery",
+    "value": "4178914725ac17ffc33ec90f20c200776208d01b4fbe04caefc7d9d3f6d9bab1",
+    "to_ids": true,
+    "comment": "captured malware: Mirai"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
     "value": "419325d2feec152808cbfb8d4b30a7c1dfbab7cf37d0cb71a7cfd40c688fd35c",
     "to_ids": true,
     "comment": "captured malware: Mirai"
@@ -1486,6 +1577,13 @@
     "value": "4293c1d8574dc87c58360d6bac3daa182f64f7785c9d41da5e0741d2b1817fc7",
     "to_ids": true,
     "comment": "captured malware: Mirai"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "430495b93ab3cfe6565e4fa495d98646a5374c0f63690923ed1cc3cb3ad6af9d",
+    "to_ids": true,
+    "comment": "captured malware: bashdlod"
    },
    {
     "type": "sha256",
@@ -1535,6 +1633,13 @@
     "value": "462520b3e77801660673a1771b93a5593985e7bc12513ebab0fcecd34998eb18",
     "to_ids": true,
     "comment": "captured malware: 家族不明（汎用名）"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "465c80fbe8e5d0020622eb3f1d79980358ae503eba0f71c6dc7a353fc0d5faae",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
    },
    {
     "type": "sha256",
@@ -1589,6 +1694,20 @@
     "type": "sha256",
     "category": "Payload delivery",
     "value": "4b44f4ce7281676bd6849776d08d79caaeb7972b75cad2f0ee6f38662cfc141f",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "4ca378b181747d3703d15185f4d287bbc0e38da8db114972f5661d64ba8d9ea2",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "4f8a720957313ef1bc0d1b7d07178988209a89d92515f6f3f5bb6943890a38a8",
     "to_ids": true,
     "comment": "captured malware: どこにも登録なし"
    },
@@ -1770,6 +1889,13 @@
    {
     "type": "sha256",
     "category": "Payload delivery",
+    "value": "5e2084f81366d5ac3a944bc64fd3c2b5ed048a25a4af0d54a788c67b37b6c9fb",
+    "to_ids": true,
+    "comment": "captured malware: 未確認"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
     "value": "5efc93a8488495931f5b0eda5413a23077808fdcc676903055901be64ff22024",
     "to_ids": true,
     "comment": "captured malware: CoinMiner（採掘）"
@@ -1833,6 +1959,13 @@
    {
     "type": "sha256",
     "category": "Payload delivery",
+    "value": "6491076a4e9413380c3daaf25ba4f95a6bd876cc658be1048970709f90252c83",
+    "to_ids": true,
+    "comment": "captured malware: Mirai"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
     "value": "64bb708b31b4b043018457c1098465ea83da7d6408c7029b2f68c333fc25891c",
     "to_ids": true,
     "comment": "captured malware: WannaCry"
@@ -1861,9 +1994,30 @@
    {
     "type": "sha256",
     "category": "Payload delivery",
+    "value": "66d450caaf685624987f31e7f01ed71ee45b44e526a595fc27469b54e0855d2d",
+    "to_ids": true,
+    "comment": "captured malware: Mirai"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
     "value": "6808977195280f51f3308cdafb44829dd754f5d2c90ad4e572ea7ff2d6797bbd",
     "to_ids": true,
     "comment": "captured malware: Mirai"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "684e4d57a4b6cc37c7f87333e751c12edbbfc9cf685ebb36d563647ae6df0e17",
+    "to_ids": true,
+    "comment": "captured malware: CoinMiner（採掘）"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "68aa8ea0bd68aff5bdccb59ed89ebdeb20f0a124fd7b19742d2a3494fe6546fd",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
    },
    {
     "type": "sha256",
@@ -1924,7 +2078,21 @@
    {
     "type": "sha256",
     "category": "Payload delivery",
+    "value": "6f645499c1fda69f3c34b5366e3e9ca4486c3f6de53564637f0d269a5c89ab40",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
     "value": "6fb1d536ea669d200ead267c8ad031a10d7eb934ae97c315279e7ddf51ba10d0",
+    "to_ids": true,
+    "comment": "captured malware: 未確認"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "706ad79c3acfd8e75f2df60d4554de5b8be0eba92b77d53632e5d5c4ef46519d",
     "to_ids": true,
     "comment": "captured malware: 未確認"
    },
@@ -2046,6 +2214,13 @@
     "value": "7b8cd695424f9b004b459ce886d92e9a24f38957dc9071510ab669a7cb89c417",
     "to_ids": true,
     "comment": "captured malware: Mirai"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "7bec536b0376c76f4cbb5a285470211a9e8160e3249d01a64343cb7cbd6adfd9",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
    },
    {
     "type": "sha256",
@@ -2246,6 +2421,13 @@
    {
     "type": "sha256",
     "category": "Payload delivery",
+    "value": "8d2864f945db6393faafa0a521fdd944eedc2a1a544abcdf122c1355c9ee2f01",
+    "to_ids": true,
+    "comment": "captured malware: Mirai"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
     "value": "8e1a67a5c03b3cd818f046c7a1605afccc0ee5ce437a0d099881f1872b54bc70",
     "to_ids": true,
     "comment": "captured malware: CoinMiner（採掘）"
@@ -2281,6 +2463,13 @@
    {
     "type": "sha256",
     "category": "Payload delivery",
+    "value": "902c06771f66444dec6b78630f02b1e8f6639dee3504e1a23060adf3d4715880",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
     "value": "9066ac0e2cc708b8cf5ced8e5b7d9d754f848c5769521a2db252bf518616ef33",
     "to_ids": true,
     "comment": "captured malware: CoinMiner（採掘）"
@@ -2289,6 +2478,20 @@
     "type": "sha256",
     "category": "Payload delivery",
     "value": "94d590751fd10b9517416d83d5d09264788e27c4377de5ae7d9dedb5ebc49145",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "953021ae44d73b588779d4a40dcb887160cf266e62558c1a5e826f603b7c47d8",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "957b4d35c1e3c38c0ee6e50639feb713b9fb5d16666225caa448db156c51a1e7",
     "to_ids": true,
     "comment": "captured malware: どこにも登録なし"
    },
@@ -2312,6 +2515,13 @@
     "value": "98007c5c1aec882eff398b527fb9265d9e93e7216354e8b309db53998023db7e",
     "to_ids": true,
     "comment": "captured malware: Mirai"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "9863880eec96d21d5a48f281613d904c0b240abc1ed70e1022ac7da207fd6cbb",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
    },
    {
     "type": "sha256",
@@ -2351,6 +2561,13 @@
    {
     "type": "sha256",
     "category": "Payload delivery",
+    "value": "9a2f7df52545ca1d8bf5be35d0f2eadd224e0f5bf51f5ddfe50a7f9994dcf1ef",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
     "value": "9b5cfdb8a10c3a1db7f9179afa60af697b7d10cce75acb989de3f7e465f2aa7d",
     "to_ids": true,
     "comment": "captured malware: Mirai"
@@ -2382,6 +2599,13 @@
     "value": "a074f5e9b58709497c0f8cf67b1e48a711bcb56c63e54b1365b186bdf15ba1e9",
     "to_ids": true,
     "comment": "captured malware: Mirai"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "a0b699915e99f8e17e3922cf103a29ff107b8a2dedc675f593119e959e961295",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
    },
    {
     "type": "sha256",
@@ -2449,6 +2673,13 @@
    {
     "type": "sha256",
     "category": "Payload delivery",
+    "value": "a538bcea9b06e02e5e6388391ea407c0f545972a7d0b19c6dd7e9e47c9233ea6",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
     "value": "a5dadf433285eb21ab5c812fd45535cf079cc1759d16b7b71f41ae21e7fdf468",
     "to_ids": true,
     "comment": "captured malware: CoinMiner（採掘）"
@@ -2505,6 +2736,13 @@
    {
     "type": "sha256",
     "category": "Payload delivery",
+    "value": "a9bd119f86bf5fa3b246d88798212605c6054c3af36f8920a74ed058383c1654",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
     "value": "abca7c4519e1e81d7085adfc60a0afe5a04153a00f3e019f1c181e96334c1c6d",
     "to_ids": true,
     "comment": "captured malware: Mirai"
@@ -2548,6 +2786,13 @@
     "type": "sha256",
     "category": "Payload delivery",
     "value": "af77b643964afd794460d28ab8a11b0ec8790cd5463abfde126613a4f3bccd32",
+    "to_ids": true,
+    "comment": "captured malware: 家族不明（汎用名）"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "afc658ee54b153be46bedfd549d97d002ca828c66635c701b6f745828f728255",
     "to_ids": true,
     "comment": "captured malware: 家族不明（汎用名）"
    },
@@ -2834,6 +3079,13 @@
    {
     "type": "sha256",
     "category": "Payload delivery",
+    "value": "cc9a5fc4e26370cb9dfc24a11c931bf9b1ef6cf730eaffbfdc8865b479f637e2",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
     "value": "ccb2c6a8a2435bbc78c30819cc89e55f6d5ae9159048440e31f9de299e19d52e",
     "to_ids": true,
     "comment": "captured malware: どこにも登録なし"
@@ -2890,6 +3142,13 @@
    {
     "type": "sha256",
     "category": "Payload delivery",
+    "value": "d0abdaf1f031cd4ea053d9bef5f0ed3ce44c7bae52a35a21d9e45e9a43f212d2",
+    "to_ids": true,
+    "comment": "captured malware: Mirai"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
     "value": "d1cac82f44b54b0fd244a9e4122811e9ae108a197c7a65a20fd2e7552683e68e",
     "to_ids": true,
     "comment": "captured malware: CoinMiner（採掘）"
@@ -2914,6 +3173,13 @@
     "value": "d307f8aa10680b823b8f329df9948d4201c3cba5ca14fd9b11949285ceddfe3d",
     "to_ids": true,
     "comment": "captured malware: CoinMiner（採掘）"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "d310d97c9d79bcb082f72f6add9a725d9822de79f34163a96df89ac5e1b9e366",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
    },
    {
     "type": "sha256",
@@ -3177,6 +3443,20 @@
    {
     "type": "sha256",
     "category": "Payload delivery",
+    "value": "e5434b16cb4afdcdc54d5fab507ba7bed74e4fb408b60ead713e36aebcd8daef",
+    "to_ids": true,
+    "comment": "captured malware: 未確認"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "e6a073b6f74ac99d651dab1f258cdfe85accc6c523131b04f9569ed18b9a4f59",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
     "value": "e809d312fca092e290f1fe2ce4e4bbe87b2abfa0fe0fef884bab3b2a6c57e7a3",
     "to_ids": true,
     "comment": "captured malware: CoinMiner（採掘）"
@@ -3215,6 +3495,13 @@
     "value": "e9debfd9ebff984b9c65fc3ae108842a72a916e1f61eff46fa5f828afa071231",
     "to_ids": true,
     "comment": "captured malware: Mirai"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "ea288f4d65849c8d7d2fb19dc095842cdd4e78c682a71681a8b7bd57c0583a7a",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
    },
    {
     "type": "sha256",
@@ -3268,6 +3555,13 @@
    {
     "type": "sha256",
     "category": "Payload delivery",
+    "value": "eed03cce47b04046971bdf3f508d512f4d044108371373ada556c00021755d8b",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
     "value": "eef0d29f752b446d8597706dfa107f339adf208e4535c0815581c1b76662b47b",
     "to_ids": true,
     "comment": "captured malware: Mirai"
@@ -3310,6 +3604,13 @@
    {
     "type": "sha256",
     "category": "Payload delivery",
+    "value": "f494a619cfe410e05845909fdca591c0a830705a4449629d3be3c46559244466",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
     "value": "f533f666179c215da97d8154ecb73df394eccc2a8edbb21b6f14d31b4fc75d77",
     "to_ids": true,
     "comment": "captured malware: Mirai"
@@ -3334,6 +3635,13 @@
     "value": "f8627aaeca0ce39b37fcb30a670903fa18c06f8ec23168522344f736982fcabc",
     "to_ids": true,
     "comment": "captured malware: Mirai"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "f8c28666f2f2beb599dcc62721c41a82f52e63721dd2d5629073033b32a93154",
+    "to_ids": true,
+    "comment": "captured malware: 未確認"
    },
    {
     "type": "sha256",
@@ -3380,6 +3688,13 @@
    {
     "type": "sha256",
     "category": "Payload delivery",
+    "value": "fd48d63e7baaf81226b859eaf3840f75699f915ecd17c08f8de0d2530d9bd0f9",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
     "value": "fd59897621bf88ecbd0962268e79677d7f0d9e4b994f276361f1c8a9890b896b",
     "to_ids": true,
     "comment": "captured malware: Mirai"
@@ -3404,6 +3719,13 @@
     "value": "fdc54d0e4bf1fa5247ef7801c0143c9ff55326ed853f2144b4f9f64a7a5b0de6",
     "to_ids": true,
     "comment": "captured malware: CoinMiner（採掘）"
+   },
+   {
+    "type": "sha256",
+    "category": "Payload delivery",
+    "value": "fdfe7c1e6fb7c1e7e118759c6b3306eb4a038c638b5c0b29a49b0de70b89f3dd",
+    "to_ids": true,
+    "comment": "captured malware: どこにも登録なし"
    }
   ]
  }
